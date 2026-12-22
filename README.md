@@ -56,4 +56,27 @@ This repository documents my hands-on Python practice notebook (`Skillit_DSDA_no
   - *Transport Fare Calculator:* Applies complex distance calculations and layered demographic discounts (child/senior discounts).
   - *Weather Activity Recommender:* Cross-references temperature ranges and environmental conditions to output outdoor or safety guidelines.
   - *Flight Booking Selector:* Implements airline tier qualification logic based on budgets and frequent flyer statuses.
-  - *University Admission System:* Processes student registration criteria across distinct majors (Engineering, Medicine, Commerce, Arts) using custom grade, entrance scores, and extracurricular benchmarks.
+  - *University Admission System:* Processes student registration criteria across distinct majors (Engineering, Medicine, Commerce, Arts) using custom grade,   entrance scores, and extracurricular benchmarks.
+
+## Skillit_dsda_notes_2.ipynb
+## Topics Covered in this Notebook
+
+### 1. Loops
+- **While Loops:** Initialization, condition check, and loop variable updates. Handling control variables and implementing interactive menu systems with loop validation.
+- **For Loops:** Iterating over iterables (lists, strings), utilizing the `range()` function with custom start, stop, and step parameters.
+- **Built-in Iteration Helpers:** Practical implementations of `enumerate()` to track indexes and `zip()` to iterate over multiple collections in parallel.
+- **Nested Loops:** Constructing multi-dimensional arrays, tabular patterns, and generating a student report card complete with class-wide averages and statistics.
+
+### 2. Loop Control Statements
+- Utilizing `break` to exit loops prematurely when a condition is met.
+- Utilizing `continue` to skip the remainder of the current iteration and jump to the next.
+
+### 3. Functions
+- **Basic Definition and Arguments:** Setting up reusable blocks of code, positional arguments, and default argument parameters.
+- **Keyword Arguments:** Passing arguments explicitly using parameter names to bypass positioning.
+- **Return Statement:** Returning single or multiple unpacked values from custom functions.
+- **Variable Scope:** Differentiating between local scope (accessible only inside functions) and global scope variables.
+
+### 4. Advanced Functional Concepts
+- **Lambda Functions:** Creating anonymous, single-line mathematical and conditional helper functions.
+- **Map & Filter Functions:** Transforming lists using `map()` and selecting elements with `filter()` using custom rules and lambdas.
