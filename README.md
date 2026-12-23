@@ -80,3 +80,57 @@ This repository documents my hands-on Python practice notebook (`Skillit_DSDA_no
 ### 4. Advanced Functional Concepts
 - **Lambda Functions:** Creating anonymous, single-line mathematical and conditional helper functions.
 - **Map & Filter Functions:** Transforming lists using `map()` and selecting elements with `filter()` using custom rules and lambdas.
+
+# SkillIT_DSDA_notes_3.ipynb 
+## Comprehensions & Exception Handling
+
+This notebook contains a series of exercises designed to practice and master core Python concepts, specifically focusing on **Dictionary Comprehensions** and robust **Exception Handling** techniques.
+
+---
+
+## Table of Contents
+1. [Concepts Covered](#concepts-covered)
+2. [Exercises Breakdown](#exercises-breakdown)
+    - [Exercise 1: Dictionary Comprehension Basics](#exercise-1-dictionary-comprehension-basics)
+    - [Exercise 2: Dictionary Comprehension with zip()](#exercise-2-dictionary-comprehension-with-zip)
+    - [Exercise 3: try-except Calculator](#exercise-3-try-except-calculator)
+    - [Exercise 4: Safe Dictionary Lookup System](#exercise-4-safe-dictionary-lookup-system)
+    - [Exercise 5: Combined Data Validator](#exercise-5-combined-data-validator)
+
+---
+
+## Concepts Covered
+
+### 1. Dictionary Comprehensions
+An elegant and concise way to create new dictionaries from iterables. It supports conditional logic to filter or transform key-value pairs.
+* **Syntax:** `{key_expression: value_expression for item in iterable if condition}`
+* **With zip():** Easily pair two lists together into key-value pairs.
+
+### 2. Exception Handling (`try-except` blocks)
+Ensures that programs can handle errors gracefully without crashing. 
+* **`try`**: Code block that might throw an exception.
+* **`except`**: Captures and handles specific errors (e.g., `ValueError`, `ZeroDivisionError`, `KeyError`).
+* **`else`**: Runs code if no errors occur.
+* **`finally`**: Runs clean-up code unconditionally.
+
+---
+
+## Exercises Breakdown
+
+### Exercise 1: Dictionary Comprehension Basics
+- Creating cubed values from a list.
+- Mapping numbers to 'Even' or 'Odd'.
+- Filtering numbers divisible by 3 and squaring them.
+
+### Exercise 2: Dictionary Comprehension with zip()
+- Pairing a list of product names and prices using `zip()` into a base dictionary.
+- Constructing a second dictionary to apply a 12% GST markup to all values.
+
+### Exercise 3: try-except Calculator
+- A interactive loop-based calculator implementing comprehensive safety guards for division by zero and non-numeric inputs.
+
+### Exercise 4: Safe Dictionary Lookup System
+- A safe dictionary retrieval system that wraps key checks in a `try-except` block to return helpful user error feedback instead of a standard `KeyError` traceback.
+
+### Exercise 5: Combined Data Validator
+- An advanced utility combining custom exception raising, type casting, range validation, conditional dictionary filtering, and overall statistic calculations (including exception-safe average calculations when zero records are valid).
