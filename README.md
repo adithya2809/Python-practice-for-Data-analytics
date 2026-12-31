@@ -134,3 +134,72 @@ Ensures that programs can handle errors gracefully without crashing.
 
 ### Exercise 5: Combined Data Validator
 - An advanced utility combining custom exception raising, type casting, range validation, conditional dictionary filtering, and overall statistic calculations (including exception-safe average calculations when zero records are valid).
+
+
+## Topics Covered in this Section: Object-Oriented Programming (OOP)
+
+This section introduces Object-Oriented Programming (OOP) paradigms in Python. It covers the creation of classes, objects, attributes, and methods, progressing into advanced concepts like inheritance, method overriding, and runtime class inspection.
+
+### 1. Classes, Objects, and Attributes
+- **Blueprint vs. Instance:** Understanding classes as blueprints and objects as concrete instances of those blueprints.
+- **Dynamic Attribute Assignment:** Dynamically attaching custom properties to objects at runtime.
+- **Constructors (`__init__`):** Defining initializer methods to establish instance state at creation, including implementing default parameters (e.g., setting default prices or availability statuses).
+
+### 2. Methods and Behaviors
+- **Instance Methods:** Creating functions within a class that accept `self` to interact with and modify instance attributes (e.g., student grading logic, rectangle calculators, and book checkout systems).
+
+### 3. Inheritance and Code Reuse
+- **Parent vs. Child Classes:** Reusing fields and methods from base classes in specialized subclasses.
+- **The `super()` Function:** Calling parent class constructor methods to initialize base properties before establishing unique subclass variables.
+
+### 4. Method Overriding and Polymorphism
+- **Overriding:** Customizing inherited parent methods in child classes to implement specialized behavior (e.g., custom string representations, unique starting actions, or specialized payroll formulas).
+- **Extending Overridden Methods:** Using `super().method_name()` to build upon parent behaviors rather than completely replacing them.
+
+### 5. Runtime Class Inspection
+- **`isinstance()`:** Determining if an object is an instance of a specific class or subclass.
+- **`issubclass()`:** Checking class hierarchy relationships programmatically.
+
+---
+
+## OOP Exercises Breakdown
+
+### Exercise 1: Student Report Card
+- Implemented a `Student` class that dynamically calculates grades, averages, and prints structured report cards.
+
+### Exercise 2: Rectangle Calculator
+- Implemented a geometric `Rectangle` class with calculations for area, perimeter, and checking if the dimensions form a square.
+
+### Exercise 3: Library Book Tracker
+- Tracked available book copies with inventory checks using sequential `checkout` and `return_book` methods.
+
+### Exercise 4: Temperature Converter
+- Developed a utility that converts temperatures seamlessly across Fahrenheit, Celsius, and Kelvin depending on the initialized unit type.
+
+### Exercise 5: Mini Contact Book
+- Built an isolated lookup dictionary system containing contacts for separate owners, proving that instances maintain independent state namespaces.
+
+### Exercise 6: Vehicle Hierarchy
+- Built a multi-tier hierarchy (`Vehicle` -> `Car` -> `ElectricCar`) demonstrating how to override initialization, extend status strings, and modify vehicle startup behavior.
+
+### Exercise 7: Shape Hierarchy
+- Modeled `Circle` and `Rectangle` geometries extending a common `Shape` superclass, overriding mathematical formula placeholders with correct calculations.
+
+### Exercise 8: Bank Account Hierarchy
+- Designed `SavingsAccount` (with interest accrual) and `CurrentAccount` (with overdraft protection limit logic) subclasses extending a common `BankAccount` structure.
+
+### Exercise 9: Employee Payroll
+- Modeled `Manager` and `Intern` pay rates overriding base `calculate_pay()` configurations to compute custom bonuses and stipend structures.
+
+---
+
+## Capstone Project: Library Management System
+
+Designed and implemented a modular, command-driven **Library Management System** incorporating item categorization and inventory tracking.
+
+- **Hierarchical Design:** Implemented a base `Item` class, a derived `Book` class, and a specialized `Ebook` class.
+- **Overriding Standard Operations:** Overrode the double-underscore `__str__` method across subclasses to format data cleanly.
+- **Subclass-Specific Features:** Added unique attributes and methods (e.g., `download` only accessible by `Ebook` items).
+- **Category Grouping via `isinstance()`:** Built a `show_catalogue` method inside the central `Library` manager class to automatically group and format items on display by their specific class types.
+- **Inventory & Transaction State Validation:** Built exception-free lookup functions to facilitate borrowing, checking out, and returning physical books and digital items safely.
+
